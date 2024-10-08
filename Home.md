@@ -1,7 +1,11 @@
 # S3 Website Deployment Guide
 
 ## Overview
-This guide walks you through the process of deploying a static website using Amazon S3. It includes steps for building your project, uploading files, setting permissions, and enabling S3’s static website hosting.
+This post leads you through the process of deploying a static website using Amazon S3. It covers how to create your project, upload files, set permissions, and activate the static website hosting feature of S3.
+
+Video Tutorial
+For a visual tutorial, watch this [YouTube video](#). (Embed the preview below)
+
 
 ## Table of Contents
 - [Create and Set Up an S3 Bucket](#create-and-set-up-an-s3-bucket)
@@ -10,7 +14,6 @@ This guide walks you through the process of deploying a static website using Ama
 - [Configuring Access Permissions](#configuring-access-permissions)
 - [Enabling Static Website Hosting](#enabling-static-website-hosting)
 - [Accessing the Hosted Website](#accessing-the-hosted-website)
-- [Video Tutorial](#video-tutorial)
 
 ---
 
@@ -94,9 +97,5 @@ After enabling static website hosting, AWS will provide an **Endpoint URL** unde
 
 ---
 
-## 7. Video Tutorial
-For a visual tutorial, watch this [YouTube video](#). (Embed the preview below)
-
----
 
 This overview covers the steps required to set up and deploy a static website using Amazon S3, including file uploads, permissions configuration, and enabling static website hosting.
