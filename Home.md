@@ -3,9 +3,9 @@
 ## Overview
 This post leads you through the process of deploying a static website using Amazon S3. It covers how to create your project, upload files, set permissions, and activate the static website hosting feature of S3.
 
-Video Tutorial
-For a visual tutorial, watch this [YouTube video](#). (Embed the preview below)
+## Video Tutorial
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/WewEdb7DFCk/0.jpg)](https://www.youtube.com/watch?v=WewEdb7DFCk)
 
 ## Table of Contents
 - [Create and Set Up an S3 Bucket](#create-and-set-up-an-s3-bucket)
@@ -84,7 +84,7 @@ This policy grants read-only access to everyone for the objects stored in your b
 
 ---
 
-##Enabling Static Website Hosting
+## Enabling Static Website Hosting
 Next, you need to configure your S3 bucket to serve static website files:
 
 - Navigate to the **Properties** tab of your bucket.
@@ -99,7 +99,7 @@ Once this is set, the S3 bucket will automatically host your static files.
 
 ---
 
-##Access the Hosted Website
+## Accessing the Hosted Website
 After enabling static website hosting, AWS will provide an **Endpoint URL** under the **Static Website Hosting** section in the **Properties** tab. This URL is where your static website will be accessible.
 
 ### Hosted Website Example:
